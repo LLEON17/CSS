@@ -1,0 +1,31 @@
+
+:root {
+  --color-primario: #93669c;
+  --color-texto: #333;
+  --fuente-base: system-ui, sans-serif;
+}
+
+
+h1, h2 {
+  margin-top: 0;
+}
+
+header, footer {
+  background-color: var(--color-primario);
+  color: white; 
+  padding: 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+main {
+  padding: 1rem;
+}
+
+
+.destacado {
+  color:darkcyan
+}

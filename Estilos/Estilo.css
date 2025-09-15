@@ -1,31 +1,35 @@
 
-:root {
-  --color-primario: #93669c;
-  --color-texto: #333;
-  --fuente-base: system-ui, sans-serif;
+
+article > p {
+  color: blue;
+  font-weight: bold;
+}
+
+h1 + p {
+  color: crimson;
+  font-size: 20px;
+}
+
+h1 ~ p {
+  color: green;
+  font-style: italic;
+}
+
+/* Selector de descendencia: afecta a todos los <p> dentro de .articulo */
+.articulo p {
+  color: navy;
+  font-size: 1.1rem;
+}
+
+/* Selector más específico: solo los <p> dentro de .contenido */
+.articulo .contenido p {
+  color: darkred;
+  font-style: italic;
 }
 
 
-h1, h2 {
-  margin-top: 0;
-}
-
-header, footer {
-  background-color: var(--color-primario);
-  color: white; 
-  padding: 1rem;
-}
-
-nav {
-  display: flex;
-  gap: 1rem;
-}
-
-main {
-  padding: 1rem;
-}
 
 
-.destacado {
-  color:darkcyan
-}
+
+
+
